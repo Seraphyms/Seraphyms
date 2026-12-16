@@ -1,21 +1,15 @@
-<h1 align="center">Welcome to my page *☆* I'm Seraphyms </h1>
-<p align="center">。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜</p>
-<h3 align="center"> Studying full-stack development</h3>
 <div align="center">
-  <img src="banner.jpg" width="1200px" height="300px">
+  <a  href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Henny+Penny&size=22&pause=1500&color=ef5996&center=true&vCenter=true&width=435&lines=Welcome+to+my+Hub+%E2%98%86++I'm+Seraphyms+!" alt="Typing SVG" /></a>
+  </div>
+
+  <p align="center">。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜</p>
+
+<div align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Henny+Penny&size=18&duration=1&pause=1500&color=f197d2&center=true&vCenter=true&width=435&lines=%EF%BD%A5%EF%BE%9F%EF%BD%A5%EF%BD%A1%2B+++Studying+full-stack+development+%2B+%EF%BD%A1%EF%BD%A5" alt="Typing SVG" /></a>
 </div>
 
-<!--
-**Seraphyms/Seraphyms** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <img src="banner.jpg" width="900px" height="500px">
+</div>
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
