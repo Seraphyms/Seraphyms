@@ -1,6 +1,6 @@
 <h1 align="center">Welcome to my page *☆* I'm Seraphyms </h1>
 <p align="center">。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜</p>
-<h3> Studying full-stack development</h3>
+<h3 align="center"> Studying full-stack development</h3>
 <div align="center">
   <img src="banner.jpg" width="1200px" height="300px">
 </div>
