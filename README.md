@@ -1,4 +1,9 @@
-## Hi there 👋
+<h1 align="center">Welcome to my page *☆* I'm Seraphyms </h1>
+<p align="center">。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜</p>
+<h3> Studying full-stack development</h3>
+<div align="center">
+  <img src="" width="1200px" height="300px">
+</div>
 
 <!--
 **Seraphyms/Seraphyms** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
