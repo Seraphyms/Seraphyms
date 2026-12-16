@@ -2,7 +2,7 @@
 <p align="center">。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜。。+゜゜</p>
 <h3> Studying full-stack development</h3>
 <div align="center">
-  <img src="" width="1200px" height="300px">
+  <img src="banner.jpg" width="1200px" height="300px">
 </div>
 
 <!--
